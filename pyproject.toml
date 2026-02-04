@@ -1,0 +1,12 @@
+[project]
+name = "language-shazam"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13.0"
+dependencies = [
+    "numpy==2.3",
+    "openai-whisper>=20250625",
+    "sounddevice>=0.5.5",
+    "torch>=2.10.0",
+]
